@@ -1,0 +1,4 @@
+# 大型資料集超過 GitHub 100 MB 單檔限制，請執行 信用卡偵測/download_dataset.py 下載
+信用卡偵測/creditcard.csv
+__pycache__/
+*.pyc
